@@ -1,3 +1,5 @@
+Titanic Survival Explorer is an interactive Streamlit application for exploring Titanic passenger data, visualizing survival patterns, and predicting passenger survival using a Random Forest machine learning model.
+
 ## Project structure
 
 ```text
